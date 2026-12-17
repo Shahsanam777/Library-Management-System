@@ -31,4 +31,9 @@ typedef struct {
     BookStatus status;
 } Book;
 
+int inputBook(Book *book);
+void displayBook(const Book *book);
+const char *getGenreName(Genre genre);
+const char *getStatusName(BookStatus status);
+
 #endif
